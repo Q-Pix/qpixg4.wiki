@@ -1,8 +1,9 @@
 * Event ID
-* Track ID
-* Parent track ID
-* PDG code
-* Steps (hits)
-  - 4-vector
-  - 4-momentum
-  - Process
+* Tracks
+  * Track ID
+  * Parent track ID
+  * PDG code
+  * Steps (hits)
+    * 4-vector
+    * 4-momentum
+    * Process
