@@ -3,12 +3,18 @@
   * Track ID
   * Parent track ID
   * PDG code
-  * Global time (time since the event in which the track belongs is created)
+  * Mass
+  * Charge
+  * Global time (time since the event in which the track belongs to is created)
   * Steps (hits)
     * 4-vector
     * 4-momentum
     * Process
 
 * MARLEY
-  * Initial particles
-  * Final particles
+  * Initial/final particles
+    * PDG code
+    * 4-vector
+    * 4-momentum
+    * Mass
+    * Charge
