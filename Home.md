@@ -12,7 +12,7 @@ Before building you will need `Geant4`, `ROOT`, and `Marley` installed and setup
 ```bash
 source ~/software/GEANT4/geant4.10.06/bin/geant4.sh
 source ~/software/ROOT/build/bin/thisroot.sh
-source ~/software/MARLEY/marley/setup_marley.sh'
+source ~/software/MARLEY/marley/setup_marley.sh
 ```
 
 Firstly we need to clone the directory, so you should open a terminal and go to a directory you want the project to be in
@@ -27,6 +27,15 @@ cmake ../
 make
 ```
 If everything is setup this should not have any issue and only take a few seconds. 
+
+### getting the supernova file
+In order to run the `Marley` supernova time profile you will need an external file which is in the drive [HERE](https://drive.google.com/file/d/1k8-sXe2bqhms2t3URkfTN6dpgVv_tgdL/view?usp=sharing).
+You can either download it directly and place it in the `cfg` folder or you can grab it with `wget` (`brew install wget` if you dont have it).
+Then form the `Q_PIX_GEANT4` directory 
+```bash
+cd cfg/
+wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=1k8-sXe2bqhms2t3URkfTN6dpgVv_tgdL' -O nusperbin2d.root
+``` 
 
 ### Usage
 
