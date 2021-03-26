@@ -35,6 +35,6 @@ This can be ran in a batch mode with a macro file such as the ones in the `macro
 The preferred way to run the code is to pass a macro file, this can be done from the `Q_PIX_GEANT4` directory as  
 
 ```bash
-.Build/app/G4Basic macros/Template_Supernova_Neutrino.mac
+./Build/app/G4Basic macros/Template_Supernova_Neutrino.mac
 ```
 
