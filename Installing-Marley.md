@@ -12,4 +12,9 @@ We need make a slight tweak to the setup_marley.sh file by adding the flowing to
 export CPLUS_INCLUDE_PATH=${CPLUS_INCLUDE_PATH}:${THIS_DIRECTORY}/include
 export LIBRARY_PATH=${LIBRARY_PATH}:${THIS_DIRECTORY}/build
 ```
-once that is done you will need to source the `Marley` environment before building `Q_PIX_GEANT4`.
+once that is done you will need to make `Marley' by going into the build directory
+```bash
+cd build/
+make all
+```
+Finally, source the `Marley` environment before building `Q_PIX_GEANT4`.
