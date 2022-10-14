@@ -47,3 +47,15 @@ The preferred way to run the code is to pass a macro file, this can be done from
 ./Build/app/G4_QPIX macros/Template_Supernova_Neutrino.mac
 ```
 
+
+
+# Current version of qpixg4: v2.0.0
+
+Dependencies:
+* Geant4 11.0+
+
+# Old version of qpixg4: v1.2.0
+
+Dependencies:
+* Geant4 10.6+
+
