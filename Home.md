@@ -53,9 +53,12 @@ The preferred way to run the code is to pass a macro file, this can be done from
 
 Dependencies:
 * Geant4 11.0+
+* ROOT 6.18/06+
+* marley v1.2.0+
 
 # Old version of qpixg4: v1.2.0
 
 Dependencies:
 * Geant4 10.6+
-
+* ROOT 6.18/06+
+* marley v1.2.0+
