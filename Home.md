@@ -52,7 +52,7 @@ The preferred way to run the code is to pass a macro file, this can be done from
 # Current version of qpixg4: v2.0.0
 
 Dependencies:
-* Geant4 11.0+
+* Geant4 10.7+
 * ROOT 6.18/06+
 * marley v1.2.0+
 
