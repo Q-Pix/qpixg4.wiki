@@ -24,7 +24,7 @@ mkdir geant4.10.06-build
 Before building, you will need to define the following paths:
 ```bash
 export XERCESC_DIR=/usr/local/Cellar/xerces-c/3.2.2/
-export GEANT4_DIR=/Users/austinmcdonald/software/GEANT4/geant4.10.06
+export GEANT4_DIR=/Users/JohnDoe/software/GEANT4/geant4.10.06
 ```
 Navigate to your build directory and run the following:
 ```
