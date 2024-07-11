@@ -11,9 +11,8 @@ brew install cmake
 ```
 In addition, you will need xQuartz which can be installed/found at https://www.xquartz.org/
 
-make a giant directory and grab the latest source of geant from the site. 
-https://geant4.web.cern.ch/support/download
-move the tar to the giant directory and unpack it 
+After making a directory to include Geant, you can install the latest source from https://geant4.web.cern.ch/support/download
+Move the tar to your Geant directory and unpack it 
 e.g. /Users/austinmcdonald/Documents/software/GEANT4 which only has the geant4.tar.gz in it. Then unpack the tar file with 
 ```bash
 tar -xzvf geant4.10.06.tar.gz
