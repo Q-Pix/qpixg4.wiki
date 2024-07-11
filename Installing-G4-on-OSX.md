@@ -1,7 +1,6 @@
 ## Geant4 Installation (if needed)
 
-If you do not have brew installed you will need to do that. This will make all the directory’s you will need to hold packages and what not. 
-https://brew.sh/
+In order to install Geant4, we will need a package management software such as HomeBrew, EasyBuild, or similar. HomeBrew is commonly used on personal devices and can be found [HERE] https://brew.sh/
 Geant4 will also need xerces-c, and this can be easily installed with home brew but you should check if you have it first on mac its normally located in /usr/local/Cellar if not you can install with 
 ```bash
 brew install xerces-c
