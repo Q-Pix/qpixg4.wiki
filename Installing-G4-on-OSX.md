@@ -1,4 +1,4 @@
-## Installation Geant4 (if needed)
+## Geant4 Installation (if needed)
 
 If you do not have brew installed you will need to do that. This will make all the directory’s you will need to hold packages and what not. 
 https://brew.sh/
