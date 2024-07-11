@@ -5,11 +5,11 @@ Geant4 will also need xerces-c which can be easily installed using HomeBrew (Not
 ```bash
 brew install xerces-c
 ```
-You will also need cmake you can install it in a similar way 
+You will also need cmake installed. This can be done similarly: 
 ```bash
 brew install cmake
 ```
-you will also need xQuartz with can be installed from 
+In addition, you will need xQuartz which can be installed using:
 https://www.xquartz.org/
 
 make a giant directory and grab the latest source of geant from the site. 
