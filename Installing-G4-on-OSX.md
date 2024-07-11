@@ -39,7 +39,9 @@ Finally, you can install using:
 ```bash
 cmake --build . --target install
 ```
-Once this is completed, Geant4 will be installed!
+Once this is completed, Geant4 will be installed! 
+
+Optional: For later use, you can define a path to your Geant library. For Example:
 ```bash
 export DYLD_LIBRARY_PATH=/Users/austinmcdonald/software/GEANT4/geant4.10.06/lib
 ```
