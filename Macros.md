@@ -1,10 +1,10 @@
 ## Macro
 
-There are various "macros" in the `Q_PIX_GEANT4/macros/` folder and they all have more or less the same structure, which will be described here. 
+There are various "macros" in the `Q_PIX_GEANT4/macros/` folder which all have more or less the same structure. We will describe some of that structure here.
 
-First the `Geant4` verbose levels are set. Then the `Geant4` messengers are declared, these are the `G4GenericMessenger` that are defined in the code to allow for our user inputs. After that we initialize the run and set the seed. 
+First the `Geant4` verbose levels are set. Then the `Geant4` messengers are declared. These messengers are the `G4GenericMessenger` defined in the code to allow for user inputs. Next, we initialize the run and set the seed. 
 
-If you're using `Marley` or the `Supernova` you will need to setup the other parameters that are in the examples. 
+If you are using `Marley` or `Supernova` you will need to set up the other parameters that are in the examples. 
 ```bash
 /control/verbose 1
 /run/verbose 1
