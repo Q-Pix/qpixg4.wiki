@@ -5,7 +5,7 @@ Geant4 will also need xerces-c which can be easily installed using HomeBrew (Not
 ```bash
 brew install xerces-c
 ```
-you will also need cmake you can install it in a similar way 
+You will also need cmake you can install it in a similar way 
 ```bash
 brew install cmake
 ```
