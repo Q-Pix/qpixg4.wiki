@@ -9,8 +9,7 @@ You will also need cmake installed. This can be done similarly:
 ```bash
 brew install cmake
 ```
-In addition, you will need xQuartz which can be installed using:
-https://www.xquartz.org/
+In addition, you will need xQuartz which can be installed/found at https://www.xquartz.org/
 
 make a giant directory and grab the latest source of geant from the site. 
 https://geant4.web.cern.ch/support/download
