@@ -1,6 +1,6 @@
 ## Geant4 Installation (if needed)
 
-In order to install Geant4, we will need a package management software such as HomeBrew, EasyBuild, or similar. HomeBrew is commonly used on personal devices and can be found at https://brew.sh/.
+In order to install Geant4, we will need a package management software such as HomeBrew, EasyBuild, or similar. HomeBrew is commonly used on personal devices and can be found at (https://brew.sh/).
 Geant4 will also need xerces-c which can be easily installed using HomeBrew (Note: If using a mac, xerces-c could already be installed. You can check by looking in /usr/local/Cellar where it is commonly located.) You can install xerces-c using the following:
 ```bash
 brew install xerces-c
@@ -9,15 +9,15 @@ You will also need cmake installed. This can be done similarly:
 ```bash
 brew install cmake
 ```
-In addition, you will need xQuartz which can be installed/found at https://www.xquartz.org/
+In addition, you will need xQuartz which can be installed/found at (https://www.xquartz.org/).
 
-After making a directory to include Geant, you can install the latest source from https://geant4.web.cern.ch/support/download
-Move the tar to your Geant directory and unpack it 
-e.g. /Users/austinmcdonald/Documents/software/GEANT4 which only has the geant4.tar.gz in it. Then unpack the tar file with 
+After making a directory to include Geant (e.g. /Users/JohnDoe/Documents/software/GEANT4), you can install the latest source from (https://geant4.web.cern.ch/support/download).
+
+Move the geant4.tar.gz (or similarly named file) to your Geant directory and unpack it . This directory should only contain the geant4.tar.gz in it. You can then unpack the file using:
 ```bash
 tar -xzvf geant4.10.06.tar.gz
 ```
-then make a build directory these need to be defined before compiling to your specific ones
+You will then need to make a build directory. This will need to be defined before compiling to your specific ones
 e.g 
 ```bash
 mkdir geant4.10.06-build
