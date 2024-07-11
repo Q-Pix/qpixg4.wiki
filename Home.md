@@ -28,7 +28,7 @@ make
 ```
 If all appropriate setups have been performed, this process should only take a few seconds. 
 
-### getting the supernova file
+### Getting the SuperNova File
 In order to run the `Marley` supernova time profile you will need an external file which is in the drive [HERE](https://drive.google.com/file/d/1k8-sXe2bqhms2t3URkfTN6dpgVv_tgdL/view?usp=sharing).
 You can either download it directly and place it in the `cfg` folder or you can grab it with `wget` (`brew install wget` if you dont have it).
 From the `Q_PIX_GEANT4` directory you can then run:
