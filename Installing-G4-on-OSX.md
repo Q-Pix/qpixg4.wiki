@@ -26,20 +26,20 @@ Before building, you will need to define the following paths:
 export XERCESC_DIR=/usr/local/Cellar/xerces-c/3.2.2/
 export GEANT4_DIR=/Users/austinmcdonald/software/GEANT4/geant4.10.06
 ```
-Now you should be in the build directory and you can run
+Navigate to your build directory and run the following:
 ```
 cmake -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_OPENGL_X11=ON -DGEANT4_USE_GDML=ON -DXERCESC_ROOT_DIR=$XERCESC_DIR -DCMAKE_INSTALL_PREFIX=$GEANT4_DIR $GEANT4_DIR
 ```
 
-then build it with (here the 6 lets it compile on all 6 cores just change it to how many you have [this step takes a bit])
+You can then execute the building process using the commands here: (Note: The "6" lets it compile on all 6 cores. You can change this number to be however many cores your prefer. This command may take a while.)
 ```bash
 cmake --build . -j 6
 ```
-and install it
+Finally, you can install using:
 ```bash
 cmake --build . --target install
 ```
-Once this is completed Geant4 is now installed.
+Once this is completed, Geant4 will be installed!
 ```bash
 export DYLD_LIBRARY_PATH=/Users/austinmcdonald/software/GEANT4/geant4.10.06/lib
 ```
