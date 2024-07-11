@@ -17,12 +17,11 @@ Move the geant4.tar.gz (or similarly named file) to your Geant directory and unp
 ```bash
 tar -xzvf geant4.10.06.tar.gz
 ```
-You will then need to make a build directory. This will need to be defined before compiling to your specific ones
-e.g 
+You will then need to make a build directory. For example, you can run:
 ```bash
 mkdir geant4.10.06-build
 ```
-Now before we build it we need to define these paths
+Before building, you will need to define the following paths:
 ```bash
 export XERCESC_DIR=/usr/local/Cellar/xerces-c/3.2.2/
 export GEANT4_DIR=/Users/austinmcdonald/software/GEANT4/geant4.10.06
