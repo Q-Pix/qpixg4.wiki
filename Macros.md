@@ -18,10 +18,10 @@ If you are using `Marley` or `Supernova` you will need to set up the other param
 /random/setSeeds 0 31
 ```
 
-The `Marley` and `Supernova` examples dont have too much that can be tweaked in the macro. However if you are using the General Particle Source (GPS) then there is much more macro flexibility. 
+The `Marley` and `Supernova` examples do not have much which can be tweaked in the macro. However, if you are using the General Particle Source (GPS) then you have much more macro flexibility. 
 
-For example you can have point, volume, and plane sources. As well as, uniform, Gaussian, and mono energetic energy's set.
-These three templates show the various examples, 
+For example you can include point, volume, and plane sources. You also have access to uniform, gaussian, and mono energetic energy sets.
+The following examples show these three templates:
 ```bash
 Template_ParticleGun_Plane.macro
 Template_ParticleGun_Sphere.macro
