@@ -1,3 +1,5 @@
+The following is the structure of the Root Tree/Branches.
+
 * Event ID
 * Tracks
   * Track ID
