@@ -8,7 +8,7 @@ This is a Geant4 based code which has been tailored to simulate particle interac
 Here in the main page of the wiki. We will go through grabbing the project, building, and running the example. For details about the classes/CPP files we refer you to the source code, the Geant4 guide, or talking to Austin or Johnny. Some miscellaneous items will be covered in the pages on the right.
 
 ### Building
-Before building you will need `Geant4`, `ROOT`, and `Marley` installed and setup. See the page on the right for the `Marley` setup. For an example these need to ran in order to setup the environment.
+Before building you will need `Geant4`, `ROOT`, and `Marley` installed and setup. See the page on the right for the `Marley` setup. For an example these need to run in order to setup the environment.
 ```bash
 source ~/software/GEANT4/geant4.10.06/bin/geant4.sh
 source ~/software/ROOT/build/bin/thisroot.sh
