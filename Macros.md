@@ -4,7 +4,7 @@ There are various "macros" in the `Q_PIX_GEANT4/macros/` folder which all have m
 
 First the `Geant4` verbose levels are set. Then the `Geant4` messengers are declared. These messengers are the `G4GenericMessenger` defined in the code to allow for user inputs. Next, we initialize the run and set the seed. 
 
-If you are using `Marley` or `Supernova` you will need to set up the other parameters that are in the examples. 
+If you are using `Marley` or `Supernova` you will need to set up the other parameters shown here: 
 ```bash
 /control/verbose 1
 /run/verbose 1
